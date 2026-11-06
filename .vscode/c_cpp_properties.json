@@ -8,8 +8,8 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/pawar/OneDrive/Documents/PlatformIO/Projects/Smart-Vibration-Monitor/include",
-                "C:/Users/pawar/OneDrive/Documents/PlatformIO/Projects/Smart-Vibration-Monitor/src",
+                "C:/Users/pawar/OneDrive/Desktop/Smart-Vibration-Monitor/include",
+                "C:/Users/pawar/OneDrive/Desktop/Smart-Vibration-Monitor/src",
                 "C:/Users/pawar/.platformio/packages/framework-arduino-avr/cores/arduino",
                 "C:/Users/pawar/.platformio/packages/framework-arduino-avr/variants/eightanaloginputs",
                 "C:/Users/pawar/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
@@ -22,8 +22,8 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/pawar/OneDrive/Documents/PlatformIO/Projects/Smart-Vibration-Monitor/include",
-                    "C:/Users/pawar/OneDrive/Documents/PlatformIO/Projects/Smart-Vibration-Monitor/src",
+                    "C:/Users/pawar/OneDrive/Desktop/Smart-Vibration-Monitor/include",
+                    "C:/Users/pawar/OneDrive/Desktop/Smart-Vibration-Monitor/src",
                     "C:/Users/pawar/.platformio/packages/framework-arduino-avr/cores/arduino",
                     "C:/Users/pawar/.platformio/packages/framework-arduino-avr/variants/eightanaloginputs",
                     "C:/Users/pawar/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
