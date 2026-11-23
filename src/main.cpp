@@ -3,11 +3,19 @@
 #include <Wire.h>
 
 const byte MPU_ADDR = 0x68;
+const int MOTOR_IN1 = 5;
+const int MOTOR_IN2 = 6;
 const unsigned long SAMPLE_INTERVAL_US = 10000; // 100 Hz
 
 void setup() {
     Serial.begin(115200);
     Wire.begin();
+
+    // Start motor continuously
+    pinMode(MOTOR_IN1, OUTPUT);
+    pinMode(MOTOR_IN2, OUTPUT);
+    digitalWrite(MOTOR_IN1, HIGH);
+    digitalWrite(MOTOR_IN2, LOW);
 
     // Wake up MPU6050
     Wire.beginTransmission(MPU_ADDR);
@@ -21,13 +29,13 @@ void setup() {
     Wire.write(0x00);
     Wire.endTransmission();
 
-    // Set digital low-pass filter
+    // Configure low-pass filter
     Wire.beginTransmission(MPU_ADDR);
     Wire.write(0x1A);
     Wire.write(0x03);
     Wire.endTransmission();
 
-    // Set sample rate divider: 1 kHz / (1 + 9) = 100 Hz
+    // Set sample rate
     Wire.beginTransmission(MPU_ADDR);
     Wire.write(0x19);
     Wire.write(0x09);
@@ -35,7 +43,6 @@ void setup() {
 
     delay(1000);
 
-    Serial.println("MPU6050 Raw Vibration Data");
     Serial.println("Time_us,Ax_g,Ay_g,Az_g");
 }
 
